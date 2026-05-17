@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Cristopher Badillo! 👋
 
-<!--
-**cristopherbradly2002-lgtm/cristopherbradly2002-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Systems Engineering student and Full-Stack Developer passionate about process automation, digital transformation, and building efficient web systems from the ground up.
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** Python, JavaScript, PHP, SQL, HTML, CSS, Java, C, C++
+- **Web & Databases:** Full-Stack Development, Relational Databases (RDBMS), API Integrations, Web Deployment
+- **Tools & Infrastructure:** Git, GitHub, Linux, Hardware Setup & Configuration, Process Automation
+
+### 🚀 Key Projects
+
+- **Inventory Management System:** A full-stack web application featuring a relational SQL database designed to streamline warehouse logistics in real-time.
+- **E-commerce Platform Integration:** Maintenance and payment gateway integration (Mercado Pago API) for secure sandbox and production checkout processing.
+- **HR Automation Tool:** A custom Python script engineered to automate data entry and processing for employee federal records, minimizing human error.
+
+### 📬 Connect with me:
+[- LinkedIn](https://www.linkedin.com/in/cristopher-badillo/)
